@@ -1,0 +1,234 @@
+html, body, h1, h2, h3, ul, li, a, p, figure {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Calibri, Arial, sans-serif;
+    background-color: #F4F6F9;
+}
+header {
+    background-color: #0B1F3B;
+    text-align: center;
+    padding: 15px 0;
+}
+
+header img {
+    width: 120px;
+}
+nav {
+    background-color: #0B1F3B;
+    border-top: 4px solid #960018;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #960018;
+}
+.banner {
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+main {
+    background-color: #FFFFFF;
+}
+
+article {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+article h1 {
+    text-align: center;
+    color: #0B1F3B;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+article h2 {
+    text-align: center;
+    color: #960018;
+    font-size: 28px;
+    margin: 20px 0;
+}
+
+article h3 {
+    color: #0B1F3B;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+article p {
+    font-size: 18px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+section {
+    background-color: #FFFFFF;
+    border-left: 6px solid #960018;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+figure {
+    text-align: center;
+    margin-top: 20px;
+}
+
+figure img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    border: 3px solid #0B1F3B;
+}
+.fotoEstudiante {
+    width: 150px;
+    height: 150px;
+    border: 4px solid #960018; 
+    border-radius: 50%; 
+    display: block; /* Permite centrar con margin */
+    margin: 10px auto; /* Centra la imagen horizontalmente */
+}
+.info-empresa {
+    max-width: 1100px;
+    margin: 20px auto; /* Centra la caja horizontalmente */
+    padding: 20px;
+    background-color: #FFFFFF;
+    text-align: center; /* Centra el contenido interno */
+    border: 2px solid #0B1F3B; /* Borde estilo profe */
+    border-radius: 15px;
+}
+
+.dueño {
+    display: inline-block; /* Modelo profe para bloques en linea */
+    margin: 10px;
+}
+footer {
+    background-color: #0B1F3B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+footer img {
+    width: 100px;
+}
+
+footer hr {
+    border: 2px solid #960018;
+    margin: 10px auto;
+    width: 80%;
+}
+
+footer a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    color: #960018;
+}
+.control,
+.controlArea {
+    width: 100%;
+    border: 2px solid #0B1F3B;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.controlArea {
+    height: 150px;
+    resize: none;
+}
+
+.boton {
+    background-color: #960018;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.boton:hover {
+    background-color: #0B1F3B;
+}
+.cajaServicio {
+width: 300px;
+margin: 15px;
+background-color: #FFFFFF;
+border: 2px solid #0B1F3B;
+border-radius: 15px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+overflow: hidden;
+}
+
+
+.foto {
+    width: 100%;
+    display: block;
+}
+
+.textoPlan {
+    padding: 10px;
+    text-align: center;
+}
+
+.textoBtn {
+    background-color: #960018;
+    color: #FFFFFF;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.textoBtn:hover {
+    background-color: #0B1F3B;
+}
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .cajaServicio {
+        width: 100%;
+        margin: 10px 0;
+        float: none;
+    }
+
+    article {
+        padding: 20px;
+    }
+}
